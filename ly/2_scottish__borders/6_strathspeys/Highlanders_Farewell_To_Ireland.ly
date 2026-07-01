@@ -6,7 +6,7 @@
     composer = "Traditional"
     meter = "Strathspey"
     origin = "Scotland"
-    title = "The Higherlander's Farewell To Ireland"
+    title = "The Highlander's Farewell To Ireland"
   }
 
   \relative c' {

@@ -6,7 +6,7 @@
 \score {
   \header {
     composer = "Stewart Hardy"
-    meter = "Reels"
+    meter = "Reel"
     origin = "Northumberland"
     title = "Mind Your Step"
   }

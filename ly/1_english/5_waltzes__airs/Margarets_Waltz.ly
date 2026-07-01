@@ -18,37 +18,37 @@
   <<
     \relative c'' {
       \time 3/4
-      \key g \major
+      \key a \major
 
       \repeat volta 2 {
-        \partial 4 b4 |
-        d,4. e8 g a |
-        b2. |
-        a8 g e4 g |
-        a2 b4 |
-        d,4. e8 g a |
-        b4. c8 d4 |
-        b2 a4 |
-        \partial 2 g2 |
+        \partial 4 cs4 |
+        e,4. fs8 a b |
+        cs2. |
+        b8 a fs4 a |
+        b2 cs4 |
+        e,4. fs8 a b |
+        cs4. d8 e4 |
+        cs2 b4 |
+        \partial 2 a2 |
       }
 
-      \partial 4 b8 c |
-      d4. e8 fs d |
-      g2 g4 |
-      e8 d c4 e |
-      d2 b8 a |
-      g4. a8 b c |
-      d2 b4 |
-      a8 g e4 g |
-      a2 b8 c |
-      d4. e8 fs d |
-      g4. fs8 e4 |
-      d4 c b |
-      a2 b4 |
-      d,4. e8 g a |
-      b4. c8 d4 |
-      b2 a4 |
-      \partial 2 g2 |
+      \partial 4 cs8 d |
+      e4. fs8 gs e |
+      a2 a4 |
+      fs8 e d4 fs |
+      e2 cs8 b |
+      a4. b8 cs d |
+      e2 cs4 |
+      b8 a fs4 a |
+      b2 cs8 d |
+      e4. fs8 gs e |
+      a4. gs8 fs4 |
+      e4 d cs |
+      b2 cs4 |
+      e,4. fs8 a b |
+      cs4. d8 e4 |
+      cs2 b4 |
+      \partial 2 a2 |
     }
 
     \chords {
@@ -56,33 +56,33 @@
 
       % A section
       r4 |
-      g2. |
-      g |
-      c |
-      d:7 |
-      g |
-      g |
-      d:7 |
-      g2 |
+      a2. |
+      a |
+      d |
+      e:7 |
+      a |
+      a |
+      e:7 |
+      a2 |
 
       % B section
       r4 |
-      b2.:min |
-      e:min |
-      a:min |
-      d:7 |
-      e:min |
+      cs2.:min |
+      fs:min |
       b:min |
-      c |
-      d:7 |
+      e:7 |
+      fs:min |
+      cs:min |
+      d |
+      e:7 |
+      cs:min |
+      fs:min |
       b:min |
-      e:min |
-      a:min |
-      d:7 |
-      g |
-      g |
-      d:7 |
-      g2 |
+      e:7 |
+      a |
+      a |
+      e:7 |
+      a2 |
     }
   >>
 }
@@ -92,7 +92,7 @@
     composer = "Aly Bain"
     origin = "England"
     meter = "Waltz"
-    title = "Margaret's Waltz (A)"
+    title = "Margaret's Waltz (Scottishified)"
   }
 
   \relative c'' {
@@ -140,7 +140,7 @@
 \markup \vspace #1
 
 \markup \smaller \wordwrap {
-  \bold { Margaret's Waltz (A) } This A major version is based on Aly Bain's Scottishified version.
+  \bold { Margaret's Waltz (A) } This version is based on Aly Bain's Scottishified version.
 }
 \markup \smaller \wordwrap {
   Source: https://thesession.org/tunes/1678

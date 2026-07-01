@@ -18,7 +18,7 @@
       \tempo \markup { Swing }
 
       \repeat volta 2 {
-        \partial 4. d8 e fs |
+        \partial 4. d8 e[ fs] |
         g4. a8 b d |
         a4 fs \tuplet 3/2 { d8 e d } |
         d4 g g |
@@ -118,7 +118,7 @@
       \tempo \markup { Swing }
 
       \repeat volta 2 {
-        \partial 4. a8 d, e |
+        \partial 4. a8 d,[ e] |
         fs4 a d,8 e |
         fs4 a d8 e |
         e4.. a16 fs8 e |
@@ -137,25 +137,23 @@
         \partial 2 d2) |
       }
 
-      \repeat volta 2 {
-        \partial 4 d'8 e |
-        fs4.. a16 fs4 |
-        e4.. g16 fs8 e |
-        d4 b d |
-        a4.. a16 b8 cs |
-        d4 a fs |
-        b4.. a16 fs4 |
-        e2.( |
-        e4..) a16 d,8 e |
-        fs4 a d,8 e |
-        fs4 a d8 e |
-        fs4.. a16 fs8 e |
-        d4 b8 a b cs |
-        d4 a fs |
-        g4 fs e |
-        d2.( |
-        \partial 4.. d4.. ) |
-      }
+      \partial 4 d'8 e |
+      fs4.. a16 fs4 |
+      e4.. g16 fs8 e |
+      d4 b d |
+      a4.. a16 b8 cs |
+      d4 a fs |
+      b4.. a16 fs4 |
+      e2.( |
+      e4..) a16 d,8 e |
+      fs4 a d,8 e |
+      fs4 a d8 e |
+      fs4.. a16 fs8 e |
+      d4 b8 a b cs |
+      d4 a fs |
+      g4 fs e |
+      d2.( |
+      \partial 4.. d4.. ) |
     }
 
     \chords {
