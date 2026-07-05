@@ -21,3 +21,6 @@ tune-list-keys:
 
 audit-metadata:
 	./bin/audit-metadata.sh
+
+tune-count:
+	@grep -R '\\score' ly | wc -l
