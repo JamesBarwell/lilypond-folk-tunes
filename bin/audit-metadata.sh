@@ -66,7 +66,68 @@ check_type() {
     fi
 }
 
-audit_metadata() {
+check_time_signature() {
+    local file=$1
+    local tune_type=$2
+
+    if [ $tune_type = "jigs__triple_hornpipes" ]; then
+        patterns=("6/8")
+    elif [ $tune_type = "polkas" ]; then
+        patterns=("2/4")
+    elif [ $tune_type = "hornpipes" ]; then
+        patterns=("4/4")
+    elif [ $tune_type = "reels__country_dances" ]; then
+        patterns=("4/4")
+    elif [ $tune_type = "jigs_marches__triple_hornpipes" ]; then
+        patterns=("6/8")
+    elif [ $tune_type = "waltzes__airs" ]; then
+        patterns=("3/4")
+    elif [ $tune_type = "reels__rants" ]; then
+        patterns=("4/4")
+    elif [ $tune_type = "strathspeys" ]; then
+        patterns=("4/4")
+    elif [ $tune_type = "jigs__slip_jigs" ]; then
+        patterns=("6/8" "9/8")
+    elif [ $tune_type = "reels" ]; then
+        patterns=("4/4")
+    else
+        echo "Error: unknown tune type \"$tune_type\" from filepath: $file"
+        exit 1
+    fi
+
+    # regex: meter = <pattern>
+    re="\\time \"($(IFS='|'; echo "${patterns[*]}"))"
+
+    if ! grep -Eiq -- "$re" "$file"; then
+      expected=$(printf '%s|' "${patterns[@]}")
+      expected=${expected%|}
+      echo "Warning: missing expected time signature \"${expected}\" in $file" >&2
+    fi
+}
+
+check_key_signature_label() {
+    local file="$1"
+
+    while read -r line; do
+      if [[ $line == *"\key"* && $line != *"\major"* && $line != *"\minor"* ]]; then
+        read -r next_line
+
+        if [[ ! $next_line == *"\mark"* ]]; then
+          echo "Warning: missing expected mode mark on line \"${line}\" in $file" >&2
+        fi
+
+        continue
+      fi
+    done < "$file"
+}
+
+audit_file_contents() {
+    local file="$1"
+
+    check_key_signature_label $file
+}
+
+audit_file_metadata() {
     local file="$1"
 
     strip_prefix=${file#ly/}
@@ -83,10 +144,12 @@ audit_metadata() {
 
     check_region $file $region
     check_type $file $tune_type
+    check_time_signature $file $tune_type
 }
 
 find $LY_DIR -type f -name '*.ly' -print0 | while IFS= read -r -d '' ly_file; do
-    audit_metadata "$ly_file"
+    audit_file_contents "$ly_file"
+    audit_file_metadata "$ly_file"
 done
 
 echo "Audit completed"
