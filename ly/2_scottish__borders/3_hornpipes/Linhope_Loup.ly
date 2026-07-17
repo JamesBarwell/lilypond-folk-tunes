@@ -53,7 +53,7 @@
       d1 |
       e2:min a:7 |
       d2. |
-      
+
       % B section
       r4 |
       d1 |

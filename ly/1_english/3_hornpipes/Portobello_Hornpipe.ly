@@ -54,7 +54,7 @@
       d2:7/a g |
       g/b d:7/a |
       g2. |
-      
+
       % B section
       r4 |
       d2 d:7/c |

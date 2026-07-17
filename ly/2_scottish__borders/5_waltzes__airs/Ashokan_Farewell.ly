@@ -68,7 +68,7 @@
       g |
       a2 |
       a2. |
-      
+
       % B section
       d2. |
       d |
