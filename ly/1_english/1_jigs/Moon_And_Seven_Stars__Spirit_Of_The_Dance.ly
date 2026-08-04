@@ -18,7 +18,7 @@
     \key d \major
 
     \repeat volta 2 {
-      d4 a8 a g fs |
+      d4 a8 a4 fs8 |
       g8 a b a4. |
       b8 cs d e fs g |
       fs8 e d cs b a |
@@ -33,7 +33,7 @@
       e8 fs g fs4. |
       e8 fs g fs e d |
       cs8 d b a4. |
-      b8 g b a fs g |
+      b8 g b a fs a |
       b8 g b a fs a |
       b8 cs d e fs g |
       a,8 d cs d4. |
@@ -57,19 +57,19 @@
       d4 a8 b4 a8 |
       d4 a8 b4 a8 |
       d8 e fs g4 fs8 |
-      e8 fs d cs b a |
+      e4 d8 cs b a |
       d4 a8 b4 a8 |
       d4 a8 b4 a8 |
-      d8 e fs g a b |
-      a8 e cs d4. |
+      d8 e fs g4 fs8 |
+      e8 d cs d4. |
     }
 
     \repeat volta 2 {
-      a8 cs e g4. |
+      d8 e fs g4. |
       fs4. e |
-      a,8 d fs a4. |
+      e8 fs g a4. |
       g4. fs |
-      a,8 cs e g4. |
+      d8 e fs g4. |
       fs4. e |
       e8 fs g fs4 d8 |
       e4 cs8 d4. |

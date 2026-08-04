@@ -30,7 +30,7 @@
       \break
 
       \repeat volta 2 {
-        fs4 g8 e4 b8 |
+        fs4 d8 e4 b8 |
         d8. cs16 b8 a4. |
         d4 e8 fs4 a8 |
         a8. g16 fs8 e4 a,8 |
@@ -55,7 +55,7 @@
       \repeat volta 2 {
         a8. d16 fs8 a4 g8 |
         fs8. d16 e8 fs4. |
-        a,8. cs16 e8 a4 fs8 |
+        a,8. cs16 e8 g4 fs8 |
         e8. b16 cs8 d8. cs16 b8 |
         a8. d16 fs8 a4 g8 |
         fs8 d e fs4 b,8 |

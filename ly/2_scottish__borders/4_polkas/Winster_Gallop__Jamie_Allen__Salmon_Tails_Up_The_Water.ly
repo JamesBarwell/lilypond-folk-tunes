@@ -20,7 +20,7 @@
       g8 b d4 |
       a8 b16 c b8 a |
       g8 b d4 |
-      c8 e fs e |
+      c8 e g e |
       d8 b d4 |
       a8 b16 c b8 a |
       g4 g |
@@ -34,7 +34,7 @@
       fs'8 e d4 |
       fs8 e d4 |
       d4 a8. c16 |
-      b8 g g4 |
+      b8 a g4 |
     }
   }
 }
@@ -54,7 +54,7 @@
     \repeat volta 2 {
       \partial 4 g8 a |
       b4 g g a |
-      b2 d,4 a'8 b |
+      b2 g4 a8 b |
       c4 a a b |
       c2 b4 a |
       g4 g' g e |

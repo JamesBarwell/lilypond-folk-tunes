@@ -15,86 +15,86 @@
   <<
     \relative c' {
       \time 3/4
-      \key a \minor
+      \key g \minor
 
       \repeat volta 2 {
-        e4 a b |
-        c b a |
-        e'2.( |
-        e2.) |
-        e,4 a b |
-        c4 b a |
-        f'2.( |
-        f2.) |
-        d4 e f |
-        f4 e d |
-        e2 c4 |
-        a2. |
-        e4 ds e |
-        c'2 b4 |
+        d4 g a |
+        bf a g |
+        d'2.( |
+        d2.) |
+        d,4 g a |
+        bf4 a g |
+        ef'2.( |
+        ef2.) |
+        c4 d ef |
+        ef4 d c |
+        d2 bf4 |
+        g2. |
+        d4 cs d |
+        bf'2 a4 |
       }
       \alternative {
         {
-          a2.( |
-          a2) e4 |
+          g2.( |
+          g2) d4 |
         }
         {
-          a2.( |
-          a8) r a'4 gs |
+          g2.( |
+          g8) r g'4 fs |
         }
       }
 
       \repeat volta 2 {
-        g4. g8 g4 |
-        g4 a f |
-        e2 e4 |
-        e f e |
-        d4. d8 d4 |
-        d4 e d |
-        c2 c4 |
-        c4 d ds |
-        e4 r e8 e |
-        e4 d c |
-        b2.( |
-        b4) r e, |
-        e4 ds e |
-        c'2 b4 |
-      }
-      \alternative {
-        {
-          a2.( |
-          a8) r a'4 gs |
-        }
-        {
-          a,2.( |
-          a4) r a'8 gs |
-        }
-      }
-
-      \repeat volta 2 {
-        a4 r e8 ds |
-        e4 r c8 b |
-        c4 a gs |
-        a4 c e |
-        fs2 e4 |
-        d4 fs a |
-        e2.( |
-        e2) e,4 |
-        e4 gs a |
-        b2 e,4 |
-        e4 a b |
-        c2 e,4 |
-        e4 ds e |
-        c'2 b4 |
+        f4. f8 f4 |
+        f4 g ef |
+        d2 d4 |
+        d ef d |
+        c4. c8 c4 |
+        c4 d c |
+        bf2 bf4 |
+        bf4 c cs |
+        d4 r d8 d |
+        d4 c bf |
         a2.( |
+        a4) r d, |
+        d4 cs d |
+        bf'2 a4 |
       }
       \alternative {
         {
-          a4) r a'8 gs |
+          g2.( |
+          g8) r g'4 fs |
         }
         {
-          a,2.( |
-          a2.) |
+          g,2.( |
+          g4) r g'8 fs |
+        }
+      }
+
+      \repeat volta 2 {
+        g4 r d8 cs |
+        d4 r bf8 a |
+        bf4 g fs |
+        g4 bf d |
+        e2 d4 |
+        c4 e g |
+        d2.( |
+        d2) d,4 |
+        d4 fs g |
+        a2 d,4 |
+        d4 g a |
+        bf2 d,4 |
+        d4 cs d |
+        bf'2 a4 |
+        g2.( |
+      }
+      \alternative {
+        {
+          g4) r g'8 fs |
+        }
+        {
+          g,2.( |
+          g2.) |
         }
       }
     }
@@ -105,64 +105,64 @@
       \set majorSevenSymbol = "maj7"
 
       % A section
-      a2.:min |
-      a:min |
-      a:min |
-      a:min |
-      d:min |
-      d:min |
-      d:min |
-      d:min |
-      a:min |
-      a:min |
-      e:7 |
-      e:7 |
-      a:min |
-      a:min |
-      a:min |
-      a:min |
-      a:min |
-      a:min |
+      g2.:min |
+      g:min |
+      g:min |
+      g:min |
+      c:min |
+      c:min |
+      c:min |
+      c:min |
+      g:min |
+      g:min |
+      d:7 |
+      d:7 |
+      g:min |
+      g:min |
+      g:min |
+      g:min |
+      g:min |
+      g:min |
 
       % B section
-      g2. |
-      g:7 |
-      c |
-      c |
-      e:7 |
-      e:7 |
-      a:min |
-      a:min |
-      a:min |
-      a:min |
-      e:7/b |
-      e:7/e |
-      e:7 |
-      e:7 |
-      a:min |
-      a:min |
-      a:min |
-      a:min |
+      f2. |
+      f:7 |
+      bf |
+      bf |
+      d:7 |
+      d:7 |
+      g:min |
+      g:min |
+      g:min |
+      g:min |
+      d:7/a |
+      d:7/d |
+      d:7 |
+      d:7 |
+      g:min |
+      g:min |
+      g:min |
+      g:min |
 
       % C section
-      a:min |
-      a:min |
-      a:min |
-      a:min |
-      d:min |
-      d:min |
-      a:min/c |
-      a:min/c |
-      e:7/b |
-      e:7/e |
-      a:min |
-      a:min |
-      e:7 |
-      e:7 |
-      a:min |
-      a:min |
-      a:min |
-      a:min |
+      g:min |
+      g:min |
+      g:min |
+      g:min |
+      c:min |
+      c:min |
+      g:min/bf |
+      g:min/bf |
+      d:7/a |
+      d:7/d |
+      g:min |
+      g:min |
+      d:7 |
+      d:7 |
+      g:min |
+      g:min |
+      g:min |
+      g:min |
     }
   >>
 }

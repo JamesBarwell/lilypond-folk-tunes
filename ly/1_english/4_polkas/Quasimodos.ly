@@ -21,13 +21,13 @@
 
     \repeat volta 2 {
       \partial 8 d8 |
-      d8 g g a |
+      d8. g16 g8 a |
       b8. a16 g8 fs |
       e8 a a b |
       c8 a a fs |
       d8 g g a |
-      b8 a g fs |
-      g16 b8. fs16 a8. |
+      b8 a g a |
+      b16 d8. fs,16 a8. |
       \partial 8. g8. |
     }
     
@@ -50,8 +50,8 @@
       fs8 e d c |
       b8 a g g' |
       e8 c a fs' |
-      d8 b g g |
-      e'8 c a fs' |
+      d8 b g b |
+      e4 fs |
       \partial 8. g8. |
     }
   }

@@ -24,7 +24,7 @@
       d8 cs d e fs g |
       a8 fs d a4 d8 |
       e8 fs g a g fs |
-      e8 fs g a, g fs |
+      e8 fs g cs, b a |
       b8 cs d e fs g |
       a8 fs d a4 d8 |
       b8 g' g a,4 fs'8 |
@@ -36,7 +36,7 @@
       e4 e8 cs b a |
       fs'8 a g fs e d |
       g4 e8 fs4 d8 |
-      e8 fs g a, g fs |
+      e8 fs g cs, b a |
     }
     \alternative {
       {

@@ -22,11 +22,11 @@
 
       \repeat volta 2 {
         \partial 2 fs4 e |
-        e4 d d8 e fs g |
+        d4 d d8 e fs g |
         a4 a a fs'8 e |
         d4 b a fs |
         b4 e, e8 g fs e |
-        e4 d d8 e fs g |
+        d4 d d8 e fs g |
         a4 a a fs' |
         e4 d cs b |
       }

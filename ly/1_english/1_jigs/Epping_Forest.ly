@@ -15,17 +15,17 @@
   <<
     \relative c'' {
       \time 6/8
-      \key a \minor
+      \key e \minor
 
       \repeat volta 2 {
         \partial 8 r8 |
         e4 e8 d8. c16 b8 |
-        c8. b16 a8 gs4 f'8 |
-        g8. f16 e8 d4 c8 |
+        c8. b16 a8 gs4 fs'8 |
+        g8. fs16 e8 d4 c8 |
         b4.( b4) e8 |
-        g8. f16 e8 d4 b8 |
+        g8. fs16 e8 d4 b8 |
         c8. b16 a8 gs4 e8 |
-        f8. gs16 a8 a4 gs8 |
+        fs8. gs16 a8 a4 gs8 |
         \partial 1*5/8 a4.( a4) |
       }
       
@@ -34,8 +34,8 @@
       \repeat volta 2 {
         \partial 8 c16 d |
         e4. d |
-        c4.( c4) e16 f |
-        g4. f |
+        c4.( c4) e16 fs |
+        g4. fs |
         \partial 1*5/8 e4.( e4) |
       }
       
@@ -43,9 +43,9 @@
 
       \repeat volta 2 {
         \partial 8 e8 |
-        e8. f16 e8 d8. c16 b8 |
+        e8. fs16 e8 d8. c16 b8 |
         c8. b16 a8 gs4 e8 |
-        f8. g16 a8 a4 gs8 |
+        fs8. g16 a8 a4 gs8 |
         \partial 1*5/8 e4.( e4) |
       }
     }

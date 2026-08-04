@@ -17,12 +17,12 @@
 
     \repeat volta 2 {
       d8 c a g4. |
-      e8 fs g a4. |
-      d,8. e16 fs8 g a b |
+      e8 fs g a fs d |
+      d8. e16 fs8 g a b |
       c8 d e d4 d8 |
       d8 c a g4. |
-      e8 fs g a4. |
-      d,8. e16 fs8 g a b |
+      e8 fs g a fs d |
+      d8. e16 fs8 g a b |
       c8. a16 fs8 g4. |
     }
     
@@ -30,11 +30,11 @@
       %TODO check time signatures
       \partial 4. b8 c d |
       e4 c8 d4 b8 |
-      c4 a8 b g e |
-      e'4 c8 d4 b8 |
+      c4 a8 b c d |
+      e4 c8 d4 b8 |
       \partial 1 c4 b a2 |
-      e8 g fs e4. |
-      c8 b e fs4. |
+      d,8 g fs e4. |
+      e8 fs g a fs d |
       d8. e16 fs8 g a b |
       c8. a16 fs8 g4. |
     }
@@ -46,5 +46,5 @@
   \bold { South Down's } %TODO
 }
 \markup \smaller \wordwrap {
-  Source: Hugh
+  Source: Stella
 }

@@ -22,7 +22,7 @@
       fs8 g a fs d4. d8 |
       e2 fs |
       g8 fs g a g4 c |
-      b4 a8 g a4 g8 fs |
+      b4 a8 g a4 fs |
       g2 g |
     }
 
@@ -31,13 +31,13 @@
       d8 e d c b4 d |
       e4 d e fs |
       g2 d4 e8 fs |
-      g4 fs8 e d4 c8 b |
+      g4 fs8 e d4 d |
       e4 d8 c b4 a8 b |
       c4 b a g |
-      fs4 e8 fs d4 d |
+      fs8 g a fs d4. d8 |
       e2 fs |
       g8 fs g a g4 c |
-      b4 a8 g a4 g8 fs |
+      b4 a8 g a4 fs |
       g2 g |
     }
   }

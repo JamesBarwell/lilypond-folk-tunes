@@ -35,7 +35,7 @@
         \partial 4 a'8 c |
         d8 e f g a bf a g |
         e4 d8 c c d e c |
-        d8 e f g a bf g f |
+        d8 e f g a bf a g |
         a8 g f e d e f c |
         a8 bf c d e g d e |
         c4 c,4( c) f8 e |

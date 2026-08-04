@@ -32,7 +32,7 @@
 
     \repeat volta 2 {
       d'4 e8 fs g fs e d |
-      e4 e e8 fs g e |
+      e4 e e g8 e |
       d4 b b a8 g |
       fs8 g a b a2 |
       d4 e8 fs g fs e d |
@@ -77,7 +77,7 @@
       g4 b8 b g4 b |
       a8 g fs g a b c a |
       b8 d c b a c b a |
-      g4 fs g d |
+      g4 b g d |
     }
   }
 }
