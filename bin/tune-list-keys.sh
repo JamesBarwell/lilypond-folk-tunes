@@ -23,6 +23,14 @@ abbreviate_key() {
             # Capitalize the note and append 'm' for minor keys
             abbreviated_key="$(tr '[:lower:]' '[:upper:]' <<< "${full_key%% *}")m"
             ;;
+        *dorian)
+            # Capitalize the note and append 'dor' for dorian keys
+            abbreviated_key="$(tr '[:lower:]' '[:upper:]' <<< "${full_key%% *}")dor"
+            ;;
+        *mixolydian)
+            # Capitalize the note and append 'mix' for mixolydian keys
+            abbreviated_key="$(tr '[:lower:]' '[:upper:]' <<< "${full_key%% *}")mix"
+            ;;
         *)
             abbreviated_key="$full_key" # Fallback for unexpected format
             ;;
@@ -43,12 +51,12 @@ extract_title_and_key() {
     # Read the file line by line
     while IFS= read -r line; do
         # Check for title in header block
-        if [[ "$line" =~ title\ *=\ *\"(.*)\" ]]; then
+        if [[ "$line" =~ \ title\ *=\ *\"(.*)\" ]]; then
             title="${BASH_REMATCH[1]}"
         fi
 
         # Check for the key declaration
-        if [[ "$line" =~ \\key\ +([a-zA-Z]+)\ +\\(major|minor) ]]; then
+        if [[ "$line" =~ \\key\ +([a-zA-Z]+)\ +\\(major|minor|dorian|mixolydian) ]]; then
             key="${BASH_REMATCH[1]} ${BASH_REMATCH[2]}"
             abbreviated_key=$(abbreviate_key "$key")
 
@@ -66,6 +74,8 @@ extract_title_and_key() {
     # Append to output file if any titles were found
     if [[ -n "$titles_keys" ]]; then
         echo "$titles_keys" >> "$OUTPUT_FILE"
+    else
+        echo "Warning: could not extract metadata for: $file"
     fi
 }
 
