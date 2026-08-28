@@ -12,34 +12,34 @@
   }
 
   <<
-    \relative c'' {
+    \relative c' {
       \time 3/4
-      \key c \major
+      \key g \major
 
-      \partial 4 g8 a |
-      d4. a8 d4 |
-      c4. d8 c4 |
-      a4. g8 f4 |
-      \partial 2 g2 |
+      \partial 4 d8 e |
+      a4. e8 a4 |
+      g4. a8 g4 |
+      e4. d8 c4 |
+      \partial 2 d2 |
 
       \repeat segno 2 {
-        \partial 4 c8 d |
-        e4. d8 c4 |
-        e8 g4. g,8 c |
-        e2 g8 e |
-        d2 g,8 a |
-        d4. a8 d4 |
-        c4. d8 c4 |
-        a4 g f |
-        g2 c8 d |
-        e4. g,8 g' e |
-        d4. g,8 e' d |
-        c4. d8 c b |
-        c2 \fine e8 f |
-        g4. g,8 g4 |
-        e'4. d8 c4 |
-        a8 f4 a8 c4 |
-        \partial 2 g2 |
+        \partial 4 g8 a |
+        b4. a8 g4 |
+        b8 d4. d,8 g |
+        b2 d8 b |
+        a2 d,8 e |
+        a4. e8 a4 |
+        g4. a8 g4 |
+        e4 d c |
+        d2 g8 a |
+        b4. d,8 d' b |
+        a4. d,8 b' a |
+        g4. a8 g fs |
+        g2 \fine b8 c |
+        d4. d,8 d4 |
+        b'4. a8 g4 |
+        e8 c4 e8 g4 |
+        \partial 2 d2 |
       }
     }
 
@@ -48,28 +48,28 @@
 
       % A section
       r4 |
-      d2.:min |
+      a2.:min |
+      e:min |
+      c |
+      g |
+      g |
+      g |
+      g |
+      d |
       a:min |
-      f |
-      c |
-      c |
       c |
       c |
       g |
-      d:min |
-      f |
-      f |
-      c |
+      g |
+      d |
       c |
       g |
-      f |
-      c |
 
       % B section
-      c2. |
-      c:7 |
-      f |
-      c2 |
+      g2. |
+      g:7 |
+      c |
+      g2 |
     }
   >>
 }

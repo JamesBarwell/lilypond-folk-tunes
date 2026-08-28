@@ -7,7 +7,7 @@
   \header {
     composer = "Turlough O'Carolan"
     origin = "Ireland"
-    meter = "Waltz"
+    meter = "Air"
     title = "Captain O'Kane"
   }
 
@@ -60,7 +60,7 @@
       fs/a |
       g:min |
       g2:min |
-      
+
       % B section
       r4 |
       b2. |

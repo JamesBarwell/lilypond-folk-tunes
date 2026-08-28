@@ -41,6 +41,49 @@
   }
 }
 
+\score {
+  \header {
+    composer = "Traditional"
+    meter = "Reel"
+    origin = "Ireland"
+    title = "The Maids Of Mitchelstown"
+  }
+
+  \relative c' {
+    \time 4/4
+    \key d \minor
+
+    \repeat volta 2 {
+      d4 a'8 g e g g4 |
+      a4 g8 a c a g e |
+      d4 a'8 g e g g4 |
+      a4 g8 e e d d c |
+    }
+
+    \repeat volta 2 {
+      e8 g a b c4 a8 g |
+      a8 d d e f4 e8 d |
+      c8 a g e f4. g8 |
+    }
+    \alternative {
+      {
+        a8 c g e e d d4 |
+      }
+      {
+        a'8 c b d c a g e |
+      }
+    }
+  }
+}
+
 \markup \smaller \wordwrap {
+  \bold { Porthole Of The Kelp } %TODO
 }
 \markup \smaller \wordwrap { Source: https://thesession.org/tunes/263 }
+
+\markup \vspace #1
+
+\markup \smaller \wordwrap {
+  \bold { The Maids Of Mitchelstown } %TODO
+}
+\markup \smaller \wordwrap { Source: https://thesession.org/tunes/120 }

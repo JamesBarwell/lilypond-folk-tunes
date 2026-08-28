@@ -22,7 +22,7 @@
 
     \repeat volta 2 {
       d4 g, g d' e8 d c b |
-      d4 g, g d' b fs' |
+      d4 g, g d' b g' |
       d4 g, g d' e8 d c b |
       c4 a a b c e |
     }
@@ -38,7 +38,7 @@
 
     \repeat volta 2 {
       g,4 g e'8 d c b e d c b |
-      g4 g e'8 d c b d4 e |
+      g4 g e'8 d c b d4 g |
       g,4 g e'8 d c b e d c b |
       c4 a a b c e |
     }

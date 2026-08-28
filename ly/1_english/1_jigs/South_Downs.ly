@@ -5,10 +5,10 @@
 
 \score {
   \header {
-    composer = "Traditional"
+    composer = "Jim Harding"
     meter = "Jig"
     origin = "England"
-    title = "South Down's"
+    title = "South Downs"
   }
 
   \relative c'' {
@@ -25,7 +25,7 @@
       d8. e16 fs8 g a b |
       c8. a16 fs8 g4. |
     }
-    
+
     \repeat volta 2 {
       %TODO check time signatures
       \partial 4. b8 c d |
@@ -43,7 +43,7 @@
 
 
 \markup \wordwrap {
-  \bold { South Down's } %TODO
+  \bold { South Downs } %TODO
 }
 \markup \smaller \wordwrap {
   Source: Stella

@@ -8,7 +8,7 @@
     composer = "Traditional"
     meter = "Reel"
     origin = "Ireland"
-    title = "George White’s Favourite."
+    title = "George White’s Favourite"
   }
 
   \relative c'' {

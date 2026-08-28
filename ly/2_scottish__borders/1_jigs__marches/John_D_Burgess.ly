@@ -8,7 +8,7 @@
     composer = "George Cockburn"
     meter = "March"
     origin = "Scotland"
-    title = "John D Burgess"
+    title = "John D. Burgess"
   }
 
   <<
@@ -26,7 +26,7 @@
         a8 d fs a a, g' |
         fs4 e8 d4 r8 |
       }
-      
+
       \break
 
       \repeat volta 2 {
@@ -49,9 +49,9 @@
           fs4 e8 d4 r8 |
         }
       }
-      
+
       \break
-      
+
       \repeat volta 2 {
         a8. d16 fs8 a4 g8 |
         fs8. d16 e8 fs4. |
@@ -69,9 +69,9 @@
           fs4 e8 d fs g |
         }
       }
-      
+
       \break
-      
+
       \repeat volta 2 {
         a8 a, a' a4 g8 |
         fs4. a, |
@@ -107,7 +107,7 @@
       d/fs d:dim/gs |
       d2./a
       a4.:7 d |
-      
+
       % B section
       d4. g |
       d2./fs |
@@ -121,7 +121,7 @@
       d/fs d:dim/gs |
       d2./a |
       a4. d |
-      
+
       % C section
       d2. |
       d |
@@ -132,7 +132,7 @@
       d |
       a4. d |
       a d |
-      
+
       % D section
       d4. a |
       d2. |

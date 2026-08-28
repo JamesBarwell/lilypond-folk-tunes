@@ -3,7 +3,7 @@
 
 \score {
   \header {
-    composer = ""
+    composer = "Traditional"
     origin = "France"
     meter = "Bourrée"
     title = "Aurore Sand's Bourrée"

@@ -14,7 +14,8 @@
 
   \relative c'' {
     \time 4/4
-    \key g \major
+    \key a \dorian
+    \mark \markup \normalsize { Ador }
 
     \repeat volta 2 {
       a16 b c a c8. d16 e8. d16 e8 g |
