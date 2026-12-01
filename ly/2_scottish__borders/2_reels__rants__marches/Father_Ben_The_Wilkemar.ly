@@ -1,7 +1,6 @@
 \version "2.20.0"
 \language "english"
 
-\markup \rotate #30 \large \bold \with-color "red" "DRAFT"
 
 \score {
   \header {
@@ -36,7 +35,7 @@
         d8 e f g a bf a g |
         e4 d8 c c d e c |
         d8 e f g a bf a g |
-        a8 g f e d e f c |
+        a8 g f e d e d c |
         a8 bf c d e g d e |
         c4 c,4( c) f8 e |
         d8 e f g a b cs a |
@@ -62,9 +61,9 @@
       \repeat volta 2 {
         \partial 4 f'8 e |
         d4 d f4. a8 |
-        g8 e c g c d e c |
+        g8 e c e c d e c |
         d8 e f d e f g e |
-        a8 g f e d e f c |
+        a8 g f e d e d c |
         a8 bf c d e f e d |
         c4 c,( c) f'8 g |
         a8 f g e f d e cs |

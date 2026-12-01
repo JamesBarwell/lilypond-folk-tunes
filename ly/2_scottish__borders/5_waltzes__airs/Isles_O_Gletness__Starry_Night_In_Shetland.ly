@@ -26,7 +26,7 @@
       d4. e8 d4 |
       b4. a8 g4 |
       e4. fs8 g4 |
-      g4 e b'8 c |
+      g4 d b'8 c |
       d4. e8 d4 |
       b4. a8 g4 |
       e4. fs8 g4 |
@@ -207,15 +207,6 @@
     }
   >>
 }
-
-\markup \smaller \wordwrap {
-  \bold { Sunset over Foula }
-}
-\markup \smaller \wordwrap {
-  Source: Hugh
-}
-
-\markup \vspace #1
 
 \markup \smaller \wordwrap {
   \bold { Da Isles O'Gletness }

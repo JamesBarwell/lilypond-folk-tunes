@@ -28,7 +28,7 @@
     bf8. ^"Gm" a16 g8 a4 ^"Dm" d,16 e16 |
     f8. g16 a8 f'8. ^"Bb" e16 d8 |
     a16 ^"Am" d8. cs8 d4 ^"Dm" f16 g16 |
-    a8. g16 f8 a,16 f'8. d8 |
+    a8. g16 f8 d,16 f'8. d8 |
     c8. ^"F" a16 f8 g4 ^"C" d16 e16 |
     f8. ^"Dm" g16 a8 f'8. ^"Bb" g16 a8 |
     \partial 1*5/8 a,16 ^"Am" d8. cs8 ^"A" d4 ^"Dm" |

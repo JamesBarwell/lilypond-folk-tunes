@@ -18,11 +18,11 @@
 
       \repeat volta 2 {
         \partial 4 fs8 g |
-        d4 fs'8 d, g4 e'8 g, |
+        a4 fs'8 a, g4 e'8 g, |
         fs4 d'8 cs d a fs a |
         g4 e e8 fs g b |
         a4 fs fs8 e fs g |
-        d4 fs'8 d, g4 e'8 g, |
+        a4 fs'8 a, g4 e'8 g, |
         fs4 d'8 cs d a fs a |
         g8 fs e fs g a b cs |
         \partial 2. d4 fs d |

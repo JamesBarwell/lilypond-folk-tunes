@@ -20,7 +20,7 @@
       \repeat volta 2 {
         \partial 4 d4 |
         e4 g e |
-        e4 g a |
+        d4 g a |
         b4 d b |
         a2 b8 a |
         g4 e e |

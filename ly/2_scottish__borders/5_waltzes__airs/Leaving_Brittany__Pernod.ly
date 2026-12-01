@@ -8,6 +8,73 @@
     composer = "Johnny Cunningham"
     origin = "Scotland"
     meter = "Waltz"
+    title = "Leaving Brittany"
+  }
+
+  \relative c'' {
+    \time 3/4
+    \key d \minor
+
+    \partial 4 d8 c |
+    \repeat volta 2 {
+      a8 d4. f8 d |
+      a'8 d,4. c8 d |
+      a8 d4. f8 d |
+      a'8 g f e d f |
+      e8 c4. b8 c |
+      g8 c c c c a |
+      cs8 d e f g f |
+      e8 d c bf a g |
+      a8 d4. f8 d |
+      a'8 d,4. c8 d |
+      a8 d4. f8 d |
+      a'8 g f e d f |
+      e8 c4. b8 c |
+      g8 c c c c a |
+      cs8 d e cs a' cs, |
+    }
+    \alternative {
+      {
+        d2 d8 c |
+      }
+      {
+        d4. a8 d f |
+      }
+    }
+
+    \repeat volta 2 {
+      a8 a,4. d8 f |
+      a8 a,4. d8 f |
+      a4 g8 a \tuplet 3/2 { a a g } |
+      a4 g f |
+      e8 c4. b8 c |
+      g8 c c c c a |
+      cs8 d e e f g |
+      a8 a,4. d8 f |
+      a8 a,4. d8 f |
+      a4 g8 a \tuplet 3/2 { a a g } |
+      a4 g f |
+      e8 c4. b8 c |
+      g8 c c c c a |
+      cs8 d e cs a' cs, |
+
+    }
+    \alternative {
+      {
+        d4. a8 d f |
+      }
+      {
+        d4. d8 c d |
+      }
+    }
+  }
+}
+
+\score {
+  \header {
+    composer = "Johnny Cunningham"
+    origin = "Scotland"
+    meter = "Waltz"
     title = "Pernod"
   }
 
@@ -82,6 +149,14 @@
       b4:min a:7 r |
     }
   >>
+}
+
+
+\markup \smaller \wordwrap {
+  \bold { Leaving Brittany }
+}
+\markup \smaller \wordwrap {
+  Source: https://thesession.org/tunes/4170
 }
 
 \markup \smaller \wordwrap {

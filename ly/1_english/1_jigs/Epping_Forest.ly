@@ -28,7 +28,7 @@
         fs8. gs16 a8 a4 gs8 |
         \partial 1*5/8 a4.( a4) |
       }
-      
+
       \break
 
       \repeat volta 2 {
@@ -38,7 +38,7 @@
         g4. fs |
         \partial 1*5/8 e4.( e4) |
       }
-      
+
       \break
 
       \repeat volta 2 {
@@ -46,7 +46,7 @@
         e8. fs16 e8 d8. c16 b8 |
         c8. b16 a8 gs4 e8 |
         fs8. g16 a8 a4 gs8 |
-        \partial 1*5/8 e4.( e4) |
+        \partial 1*5/8 a4.( a4) |
       }
     }
 
@@ -63,20 +63,20 @@
       a:min e |
       d e |
       a1*5/8:min |
-      
+
       % B section
       r8 |
       c4. g |
       a2.:min |
       e4.:min b |
       e1*5/8:min |
-      
+
       % C section
       r8 |
       c4. g |
       a:min e |
       d e |
-      a1*5/8:min 
+      a1*5/8:min
     }
   >>
 }
